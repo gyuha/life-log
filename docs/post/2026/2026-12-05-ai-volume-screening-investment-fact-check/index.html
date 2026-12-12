@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko-kr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <script type="application/javascript" src='https://life-log.gyuha.com/js/theme-mode.js'></script>
+    <link rel="stylesheet" href='https://life-log.gyuha.com/css/frameworks.min.css' />
+    <link rel="stylesheet" href='https://life-log.gyuha.com/css/github.min.css' />
+    <link rel="stylesheet" href='https://life-log.gyuha.com/css/github-style.css' />
+    <link rel="stylesheet" href='https://life-log.gyuha.com/css/light.css' />
+    <link rel="stylesheet" href='https://life-log.gyuha.com/css/dark.css' />
+    <link rel="stylesheet" href='https://life-log.gyuha.com/css/syntax.css' />
+    <title>거래량 3배·주가 3% 이하가 기관 매집 신호일까? AI 투자 쇼츠 팩트체크 - Life Log</title>
+    
+    <link rel="icon" type='image/x-icon' href='/images/favicon.svg'>
+    
+    <meta name="theme-color" content="#1e2327">
+
+    
+    
+
+    
+    <meta name="description"
+  content="“최근 한 달 평균보다 거래량이 3배 이상 늘었는데 주가는 3%도 오르지 않은 종목을 찾으라”는 투자 쇼츠가 있다. 영상은 이것이 누군가가 물량을 받아내는, 즉 기관이나 세력의 매집 흔적이라고 설명한다. 하지만 거래량과 가격만으로 매수 주체나 미래 수익을 확인할 수는 없다. 이 글은 쇼츠의 조건을 재현 가능한 후보 탐색 규칙으로 바꾸고, AI 투자 조언과 공시 자료의 한계를 함께 살펴본다. 영상 00:00
+" />
+<meta name="keywords"
+  content='' />
+<meta name="robots" content="noodp" />
+<link rel="canonical" href="https://life-log.gyuha.com/post/2026/2026-12-05-ai-volume-screening-investment-fact-check/" />
+
+
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="거래량 3배·주가 3% 이하가 기관 매집 신호일까? AI 투자 쇼츠 팩트체크 - Life Log" />
+<meta name="twitter:description"
+  content="“최근 한 달 평균보다 거래량이 3배 이상 늘었는데 주가는 3%도 오르지 않은 종목을 찾으라”는 투자 쇼츠가 있다. 영상은 이것이 누군가가 물량을 받아내는, 즉 기관이나 세력의 매집 흔적이라고 설명한다. 하지만 거래량과 가격만으로 매수 주체나 미래 수익을 확인할 수는 없다. 이 글은 쇼츠의 조건을 재현 가능한 후보 탐색 규칙으로 바꾸고, AI 투자 조언과 공시 자료의 한계를 함께 살펴본다. 영상 00:00
+" />
+<meta name="twitter:site" content="https://life-log.gyuha.com/" />
+<meta name="twitter:creator" content="" />
+<meta name="twitter:image"
+  content="https://life-log.gyuha.com/">
+
+
+<meta property="og:type" content="article" />
+<meta property="og:title" content="거래량 3배·주가 3% 이하가 기관 매집 신호일까? AI 투자 쇼츠 팩트체크 - Life Log">
+<meta property="og:description"
+  content="“최근 한 달 평균보다 거래량이 3배 이상 늘었는데 주가는 3%도 오르지 않은 종목을 찾으라”는 투자 쇼츠가 있다. 영상은 이것이 누군가가 물량을 받아내는, 즉 기관이나 세력의 매집 흔적이라고 설명한다. 하지만 거래량과 가격만으로 매수 주체나 미래 수익을 확인할 수는 없다. 이 글은 쇼츠의 조건을 재현 가능한 후보 탐색 규칙으로 바꾸고, AI 투자 조언과 공시 자료의 한계를 함께 살펴본다. 영상 00:00
+" />
+<meta property="og:url" content="https://life-log.gyuha.com/post/2026/2026-12-05-ai-volume-screening-investment-fact-check/" />
+<meta property="og:site_name" content="거래량 3배·주가 3% 이하가 기관 매집 신호일까? AI 투자 쇼츠 팩트체크" />
+<meta property="og:image"
+  content="https://life-log.gyuha.com/">
+<meta property="og:image:width" content="2048">
+<meta property="og:image:height" content="1024">
+
+<meta property="article:published_time" content="2026-12-05 00:00:00 &#43;0900 KST" />
+
+
+
+
+
+
+
+
+
+
+
+</head>
+
+
+<body>
+  <div style="position: relative">
+  <header class="Header js-details-container Details px-3 px-md-4 px-lg-5 flex-wrap flex-md-nowrap open Details--on">
+    <div class="Header-item mobile-none" style="margin-top: -4px; margin-bottom: -4px;">
+      <a class="Header-link" href="https://life-log.gyuha.com/">
+        <svg class="octicon" viewBox="0 0 16 16" version="1.1" width="32" height="32" fill="currentColor">
+          <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z">
+          </path>
+        </svg>
+      </a>
+    </div>
+    <div class="Header-item d-md-none">
+      <button class="Header-link btn-link js-details-target" type="button"
+        onclick="document.querySelector('#header-search').style.display = document.querySelector('#header-search').style.display == 'none'? 'block': 'none'">
+        <svg height="24" class="octicon octicon-three-bars" viewBox="0 0 16 16" version="1.1" width="24">
+          <path fill-rule="evenodd" d="M1 2.75A.75.75 0 011.75 2h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 2.75zm0 5A.75.75 0 011.75 7h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 7.75zM1.75 12a.75.75 0 100 1.5h12.5a.75.75 0 100-1.5H1.75z">
+          </path>
+        </svg>
+      </button>
+    </div>
+    <div style="display: none;" id="header-search"
+      class="Header-item Header-item--full flex-column flex-md-row width-full flex-order-2 flex-md-order-none mr-0 mr-md-3 mt-3 mt-md-0 Details-content--hidden-not-important d-md-flex">
+      <div
+        class="Header-search header-search flex-auto js-site-search position-relative flex-self-stretch flex-md-self-auto mb-3 mb-md-0 mr-0 mr-md-3 scoped-search site-scoped-search js-jump-to">
+        <div class="position-relative">
+          
+          <form target="_blank" id="search-form" action="" accept-charset="UTF-8" method="get"
+            autocomplete="off">
+            <label
+              class="Header-search-label form-control input-sm header-search-wrapper p-0 js-chromeless-input-container header-search-wrapper-jump-to position-relative d-flex flex-justify-between flex-items-center">
+              <input type="text"
+                class="Header-search-input form-control input-sm header-search-input jump-to-field js-jump-to-field js-site-search-focus js-site-search-field is-clearable"
+                name="q" value="" placeholder="Search" autocomplete="off">
+            </label>
+          </form>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="Header-item Header-item--full flex-justify-center d-md-none position-relative">
+      <a class="Header-link " href="https://life-log.gyuha.com/">
+        <svg class="octicon octicon-mark-github v-align-middle" viewBox="0 0 16 16" version="1.1" width="32" height="32" fill="currentColor">
+          <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z">
+          </path>
+        </svg>
+      </a>
+    </div>
+    <div class="Header-item" style="margin-right: 0;">
+      <a href="javascript:void(0)" class="Header-link no-select" onclick="switchTheme()">
+        <svg style="fill: var(--color-profile-color-modes-toggle-moon);" class="no-select" viewBox="0 0 16 16"
+          version="1.1" width="16" height="16">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M4.52208 7.71754C7.5782 7.71754 10.0557 5.24006 10.0557 2.18394C10.0557 1.93498 10.0392 1.68986 10.0074 1.44961C9.95801 1.07727 10.3495 0.771159 10.6474 0.99992C12.1153 2.12716 13.0615 3.89999 13.0615 5.89383C13.0615 9.29958 10.3006 12.0605 6.89485 12.0605C3.95334 12.0605 1.49286 10.001 0.876728 7.24527C0.794841 6.87902 1.23668 6.65289 1.55321 6.85451C2.41106 7.40095 3.4296 7.71754 4.52208 7.71754Z">
+          </path>
+        </svg>
+      </a>
+    </div>
+  </header>
+</div>
+
+  <div id="search-result" class="container-lg px-3 new-discussion-timeline" style="display: none;">
+</div>
+
+  
+<div class="application-main">
+  <div>
+  <main>
+    <div class="gisthead pagehead bg-gray-light pb-0 pt-3 mb-4">
+      <div class="px-0">
+        <div class="mb-3 d-flex px-3 px-md-3 px-lg-5">
+          <div class="flex-auto min-width-0 width-fit mr-3">
+            <div class="d-flex">
+              <div class="d-none d-md-block">
+                <a class="avatar mr-2 flex-shrink-0" href="https://life-log.gyuha.com/">
+                  <img class=" avatar-user"
+                    src="https://life-log.gyuha.com/images/avatar.png"
+                    width="32" height="32"></a>
+              </div>
+              <div class="d-flex flex-column">
+                <h1 class="break-word f3 text-normal mb-md-0 mb-1">
+                  <span class="author">
+                    <a href="https://life-log.gyuha.com/">Gyuha</a>
+                  </span>
+                  <span class="path-divider">/</span>
+                  <strong class="mr-1 break-word">
+                    <a href="https://life-log.gyuha.com/post/2026/2026-12-05-ai-volume-screening-investment-fact-check/">거래량 3배·주가 3% 이하가 기관 매집 신호일까? AI 투자 쇼츠 팩트체크</a>
+                  </strong>
+                </h1>
+                <div class="note m-0">
+                  Created <relative-time datetime="Sat, 05 Dec 2026 00:00:00 &#43;0900"
+                    class="no-wrap">
+                    Sat, 05 Dec 2026 00:00:00 &#43;0900</relative-time>
+
+                  
+                  <span class="file-info-divider"></span>
+                  Modified <relative-time datetime="Sat, 05 Dec 2026 21:52:26 &#43;0900"
+                    class="no-wrap">
+                    Sat, 05 Dec 2026 21:52:26 &#43;0900</relative-time>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-lg px-3 new-discussion-timeline">
+      <div class="repository-content gist-content">
+        <div>
+          <div class="js-gist-file-update-container js-task-list-container file-box">
+            <div id="file-pytest" class="file my-2">
+              <div id="post-header" class="file-header d-flex flex-md-items-center flex-items-start sticky-header" style="z-index: 2">
+                <div class="file-info d-flex flex-md-items-center flex-items-start flex-order-1 flex-auto">
+                  <div class="text-mono f6 flex-auto pr-3 flex-order-2 flex-md-order-1 mt-2 mt-md-0">
+                    
+                    <summary id="toc-toggle" onclick="clickToc()" class="btn btn-octicon m-0 mr-2 p-2">
+                      <svg aria-hidden="true" viewBox="0 0 16 16" height="16" width="16" class="octicon octicon-list-unordered">
+                        <path fill-rule="evenodd" d="M2 4a1 1 0 100-2 1 1 0 000 2zm3.75-1.5a.75.75 0 000 1.5h8.5a.75.75 0 000-1.5h-8.5zm0 5a.75.75 0 000 1.5h8.5a.75.75 0 000-1.5h-8.5zm0 5a.75.75 0 000 1.5h8.5a.75.75 0 000-1.5h-8.5zM3 8a1 1 0 11-2 0 1 1 0 012 0zm-1 6a1 1 0 100-2 1 1 0 000 2z"></path>
+                      </svg>
+                    </summary>
+                    <details-menu class="SelectMenu" id="toc-details" style="display: none;">
+                      <div class="SelectMenu-modal rounded-3 mt-1" style="max-height: 340px;">
+                        <div class="SelectMenu-list SelectMenu-list--borderless p-2" style="overscroll-behavior: contain;" id="toc-list">
+                        </div>
+                      </div>
+                    </details-menu>
+                      <span class="d-none d-md-inline">3368 Words</span>
+                    
+
+                  </div>
+                  <div class="file-actions flex-order-2 pt-0">
+                    
+                    
+                    <a class="muted-link mr-3" href="https://life-log.gyuha.com/tags/%EC%83%9D%EC%84%B1%ED%98%95ai">
+                      <svg class="octicon octicon-tag" viewBox="0 0 16 16" version="1.1" width="16" height="16">
+                        <path fill-rule="evenodd"
+                          d="M2.5 7.775V2.75a.25.25 0 01.25-.25h5.025a.25.25 0 01.177.073l6.25 6.25a.25.25 0 010 .354l-5.025 5.025a.25.25 0 01-.354 0l-6.25-6.25a.25.25 0 01-.073-.177zm-1.5 0V2.75C1 1.784 1.784 1 2.75 1h5.025c.464 0 .91.184 1.238.513l6.25 6.25a1.75 1.75 0 010 2.474l-5.026 5.026a1.75 1.75 0 01-2.474 0l-6.25-6.25A1.75 1.75 0 011 7.775zM6 5a1 1 0 100 2 1 1 0 000-2z">
+                        </path>
+                      </svg>
+                      생성형ai
+                    </a>
+                    
+                    <a class="muted-link mr-3" href="https://life-log.gyuha.com/tags/%ED%88%AC%EC%9E%90">
+                      <svg class="octicon octicon-tag" viewBox="0 0 16 16" version="1.1" width="16" height="16">
+                        <path fill-rule="evenodd"
+                          d="M2.5 7.775V2.75a.25.25 0 01.25-.25h5.025a.25.25 0 01.177.073l6.25 6.25a.25.25 0 010 .354l-5.025 5.025a.25.25 0 01-.354 0l-6.25-6.25a.25.25 0 01-.073-.177zm-1.5 0V2.75C1 1.784 1.784 1 2.75 1h5.025c.464 0 .91.184 1.238.513l6.25 6.25a1.75 1.75 0 010 2.474l-5.026 5.026a1.75 1.75 0 01-2.474 0l-6.25-6.25A1.75 1.75 0 011 7.775zM6 5a1 1 0 100 2 1 1 0 000-2z">
+                        </path>
+                      </svg>
+                      투자
+                    </a>
+                    
+                    
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="Box-body px-5 pb-5" style="z-index: 1">
+                <article class="markdown-body entry-content container-lg"><p>“최근 한 달 평균보다 거래량이 3배 이상 늘었는데 주가는 3%도 오르지 않은 종목을 찾으라”는 투자 쇼츠가 있다. 영상은 이것이 누군가가 물량을 받아내는, 즉 기관이나 세력의 매집 흔적이라고 설명한다. 하지만 <strong>거래량과 가격만으로 매수 주체나 미래 수익을 확인할 수는 없다.</strong> 이 글은 쇼츠의 조건을 재현 가능한 후보 탐색 규칙으로 바꾸고, AI 투자 조언과 공시 자료의 한계를 함께 살펴본다. <a href="https://youtu.be/u8g0KdSEI6U?t=0">영상 00:00</a></p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://youtube.com/shorts/u8g0KdSEI6U">원본 쇼츠: 112조 번 천재 투자자가 AI한테 ‘이 질문’만 하는 이유</a> — 주식골드_Goldmaster. 한국어 자동 생성 자막을 기준으로 확인했다.</li>
+<li><a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/artificial-intelligence-fraud">SEC Investor.gov: AI와 투자 사기 경고</a></li>
+<li><a href="https://www.esma.europa.eu/sites/default/files/2025-03/ESMA_Warning_on_the_use_of_AI_-_EN.pdf">ESMA: AI를 투자에 사용할 때 고려할 점</a></li>
+<li><a href="https://www.sec.gov/search-filings/edgar-search-assistance/using-edgar-research-investments">SEC: EDGAR로 투자 조사하기</a> · <a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/form-13f-reports-filed-institutional-investment">Investor.gov: Form 13F</a></li>
+</ul>
+<h2 id="영상의-주장은-무엇인가">영상의 주장은 무엇인가</h2>
+<p>영상은 25년 동안 112조 원을 벌었다고 소개되는 “전설적인 퀀트 투자자”의 인터뷰를 언급한다. 그러나 쇼츠는 인터뷰의 이름, 방송사, 날짜, 원문 링크를 제시하지 않는다. 검색 가능한 공식 자료에서도 이 숫자와 인물을 연결하는 1차 출처를 확인하지 못했다. 따라서 이 글에서는 해당 수익·인물 주장을 사실로 전제하지 않는다. <a href="https://youtu.be/u8g0KdSEI6U?t=1">영상 00:01</a> · <a href="https://youtu.be/u8g0KdSEI6U?t=12">영상 00:12</a></p>
+<p>영상이 제안하는 실제 규칙은 두 단계다.</p>
+<ol>
+<li>최근 한 달 동안 평소보다 거래량이 세 배 이상 터진 종목을 모두 찾는다.</li>
+<li>그중 거래량은 급증했지만 주가 상승률이 3% 미만인 종목만 남긴다. <a href="https://youtu.be/u8g0KdSEI6U?t=26">영상 00:26</a></li>
+</ol>
+<p>이 조건은 <strong>거래량 이상치와 가격 반응의 불일치</strong>를 찾는 필터다. 필터를 계산할 수 있다는 것과 그 결과가 기관 매집을 뜻한다는 것은 전혀 다른 주장이다.</p>
+<pre class="mermaid">flowchart TD
+    A[&#34;시장 가격·거래량 데이터&#34;] --&gt; B[&#34;기준 기간 설정&#34;]
+    B --&gt; C[&#34;평균 대비 거래량 비율 계산&#34;]
+    C --&gt; D{&#34;거래량 ≥ 3배?&#34;}
+    D --&gt;|&#34;예&#34;| E[&#34;가격 변화율 계산&#34;]
+    D --&gt;|&#34;아니오&#34;| F[&#34;후보 제외&#34;]
+    E --&gt; G{&#34;상승률 &lt; 3%?&#34;}
+    G --&gt;|&#34;예&#34;| H[&#34;관찰 후보&#34;]
+    G --&gt;|&#34;아니오&#34;| I[&#34;다른 유형으로 분류&#34;]
+    classDef dataTone fill:#c5dcef,color:#333,stroke:#7fa5c4
+    classDef calcTone fill:#fde8c0,color:#333,stroke:#c9a768
+    classDef keepTone fill:#c0ecd3,color:#333,stroke:#80b995
+    classDef dropTone fill:#ffc8c4,color:#333,stroke:#c9817d
+    class A,B dataTone
+    class C,D,E,G calcTone
+    class H keepTone
+    class F,I dropTone</pre>
+<h2 id="거래량-급증은-매수만을-뜻하지-않는다">거래량 급증은 매수만을 뜻하지 않는다</h2>
+<p>거래량은 일정 기간 동안 체결된 주식 수의 합계다. 한 거래에는 매수자와 매도자가 동시에 존재하므로, 거래량이 늘었다는 사실만으로 <strong>순매수인지 순매도인지</strong>를 구분할 수 없다. 같은 가격 부근에서 거래가 많이 체결돼 주가가 크게 움직이지 않은 이유도 매수세가 매도 물량을 흡수했기 때문일 수 있지만, 반대로 대규모 매도 물량이 매수 주문에 소화된 상황일 수도 있다. <a href="https://youtu.be/u8g0KdSEI6U?t=38">영상 00:38</a></p>
+<p>또 다른 가능성도 있다. 실적 발표·공시·지수 편입·뉴스·선물과 옵션 만기·시장조성 거래가 거래량을 일시적으로 키울 수 있다. 저유동성 종목은 평소 평균이 너무 작아 거래량 배수가 과장될 수도 있다. 따라서 “3배”는 보편적인 임계값이 아니라 사용자가 정한 탐색 기준일 뿐이다.</p>
+<p>영상은 “누군가가 같은 가격에서 엄청난 물량을 받아낸다”고 해석하지만, 호가·체결 방향·공매도·뉴스·기업 이벤트를 함께 보지 않고는 그 주체를 알 수 없다. “기관이나 세력이 몰래 산다”는 표현은 영상의 추정이지 관측된 사실이 아니다. <a href="https://youtu.be/u8g0KdSEI6U?t=40">영상 00:40</a> · <a href="https://youtu.be/u8g0KdSEI6U?t=43">영상 00:43</a></p>
+<pre class="mermaid">flowchart TD
+    A[&#34;거래량 급증&#34;] --&gt; B[&#34;가능한 원인&#34;]
+    B --&gt; C[&#34;기관 매수&#34;]
+    B --&gt; D[&#34;기관·개인 매도&#34;]
+    B --&gt; E[&#34;뉴스·실적·지수 이벤트&#34;]
+    B --&gt; F[&#34;시장조성·파생상품 거래&#34;]
+    B --&gt; G[&#34;저유동성 평균의 왜곡&#34;]
+    C --&gt; H[&#34;단독으로 방향 판정 불가&#34;]
+    D --&gt; H
+    E --&gt; H
+    F --&gt; H
+    G --&gt; H
+    classDef signalTone fill:#fde8c0,color:#333,stroke:#c9a768
+    classDef causeTone fill:#c5dcef,color:#333,stroke:#7fa5c4
+    classDef warnTone fill:#ffc8c4,color:#333,stroke:#c9817d
+    class A signalTone
+    class B,C,D,E,F,G causeTone
+    class H warnTone</pre>
+<h2 id="기관-매집을-확인하려면-무엇을-더-봐야-하나">“기관 매집”을 확인하려면 무엇을 더 봐야 하나</h2>
+<p>기관 보유를 확인하는 가장 공식적인 자료 중 하나가 미국 상장 주식의 <strong>Form 13F</strong>다. 투자 재량으로 1억 달러 이상을 운용하는 기관 투자 매니저는 일정한 13(f) 증권 보유 내역을 분기별로 SEC에 보고해야 한다. 다만 13F는 분기 말 보유 내역을 사후에 보여 주는 자료라서, 오늘 발생한 거래량 급증의 원인을 실시간으로 증명하지 않는다. <a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/form-13f-reports-filed-institutional-investment">Investor.gov: Form 13F</a> · <a href="https://www.federalreserve.gov/apps/reportingforms/Report/Index/Form_13F">SEC: 13F 제출 기한</a></p>
+<p>실전에서는 다음 자료를 따로 확인해야 한다.</p>
+<ul>
+<li><strong>가격과 거래량의 여러 기간 추세:</strong> 하루의 3배가 아니라 20일·60일 평균 대비 반복되는지 확인한다.</li>
+<li><strong>상승일·하락일의 거래량:</strong> 상승일에 거래량이 늘었는지, 하락일에 더 크게 늘었는지 구분한다. 이것만으로도 매집을 확정할 수는 없다.</li>
+<li><strong>기업 공시와 뉴스:</strong> 실적, 유상증자, 전환사채, 임상 결과, 지수 편입처럼 거래량을 설명할 사건을 찾는다. SEC EDGAR는 기업과 투자기관의 공개 자료를 확인하는 출발점이다. <a href="https://www.sec.gov/search-filings/edgar-search-assistance/using-edgar-research-investments">SEC EDGAR 안내</a></li>
+<li><strong>기관 보고서의 시차:</strong> 13F는 분기별 자료이므로 현재 포지션과 다를 수 있다. SEC도 투자 결정을 내리기 전에 전체 원문을 검토하라고 안내한다. <a href="https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets">SEC 13F 데이터셋</a></li>
+</ul>
+<pre class="mermaid">flowchart TD
+    A[&#34;거래량 필터 후보&#34;] --&gt; B[&#34;가격·거래량 다기간 검토&#34;]
+    B --&gt; C[&#34;뉴스·기업 공시 확인&#34;]
+    C --&gt; D[&#34;기관 보유 자료 확인&#34;]
+    D --&gt; E[&#34;사업·재무·밸류에이션 검토&#34;]
+    E --&gt; F{&#34;가설과 위험이 모두 설명되는가&#34;}
+    F --&gt;|&#34;아니오&#34;| G[&#34;매수 보류·추가 관찰&#34;]
+    F --&gt;|&#34;예&#34;| H[&#34;포지션 규모·손실 한도 결정&#34;]
+    classDef inputTone fill:#c5dcef,color:#333,stroke:#7fa5c4
+    classDef researchTone fill:#fde8c0,color:#333,stroke:#c9a768
+    classDef decisionTone fill:#c0ecd3,color:#333,stroke:#80b995
+    classDef cautionTone fill:#ffc8c4,color:#333,stroke:#c9817d
+    class A inputTone
+    class B,C,D,E researchTone
+    class F decisionTone
+    class G cautionTone
+    class H decisionTone</pre>
+<h2 id="ai에게-질문할-때-바꿔야-할-부분">AI에게 질문할 때 바꿔야 할 부분</h2>
+<p>쇼츠는 AI에게 “오를 종목 하나를 찍어 달라”고 묻는 대신 조건을 명확히 쓰라고 말한다. <a href="https://youtu.be/u8g0KdSEI6U?t=16">영상 00:16</a> 조건을 구조화하는 것 자체는 분석에 도움이 될 수 있다. 하지만 AI가 최신 가격·거래량 데이터에 실제로 접근하지 못한다면, 결과는 계산이 아니라 그럴듯한 추측이다.</p>
+<p>좋은 질문은 “무슨 종목을 사?”가 아니라 다음처럼 <strong>데이터와 검증 방법을 지정</strong>한다.</p>
+<blockquote>
+<p>최근 60거래일의 거래량과 종가 데이터를 사용해 20일 평균 거래량 대비 상대 거래량을 계산하라. 거래량이 3배 이상인 날짜를 표시하고, 같은 날의 수익률·뉴스·공시를 함께 표로 정리하라. 매집이라고 단정하지 말고 가능한 설명을 세 가지 이상 제시하라. 데이터 기준 시각과 누락된 값도 표시하라.</p>
+</blockquote>
+<p>이렇게 물어도 AI가 미래 주가를 예측해 주는 것은 아니다. SEC Investor.gov는 AI가 생성한 정보를 이용해 투자 결정을 내리거나 시장 방향·증권 가격 변화를 예측하려는 시도에 주의하라고 경고한다. ESMA도 AI가 부정확하거나 오래됐거나 불완전한 자료에 기반해 오해를 일으킬 수 있으며, 공용 AI에 금융 상황과 같은 개인정보를 입력하지 말라고 안내한다. <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/artificial-intelligence-fraud">SEC Investor.gov AI 경고</a> · <a href="https://www.esma.europa.eu/sites/default/files/2025-03/ESMA_Warning_on_the_use_of_AI_-_EN.pdf">ESMA AI 투자 경고</a></p>
+<h2 id="실전-적용-포인트">실전 적용 포인트</h2>
+<ol>
+<li><strong>필터는 알림으로만 쓴다.</strong> 거래량 3배·상승률 3% 미만은 매수 신호가 아니라 조사 목록을 만드는 조건이다. <a href="https://youtu.be/u8g0KdSEI6U?t=28">영상 00:28</a></li>
+<li><strong>평균 기간을 명시한다.</strong> “최근 한 달”이 거래일 20일인지 달력 30일인지, 거래량 평균에서 이벤트 날짜를 포함하는지 정한다.</li>
+<li><strong>주체를 추정하기 전에 사건을 찾는다.</strong> 실적, 공시, 유상증자, 전환사채, 지수 변경, 뉴스가 거래량을 설명하는지 먼저 확인한다.</li>
+<li><strong>공시와 데이터의 시차를 기록한다.</strong> 13F 같은 기관 자료는 분기별·사후 자료이므로 오늘의 매매를 확인하는 실시간 신호가 아니다. <a href="https://www.sec.gov/search-filings/edgar-search-assistance/using-edgar-research-investments">SEC 13F 안내</a></li>
+<li><strong>백테스트한다.</strong> 과거에 같은 조건을 적용해 거래비용·슬리피지·상장폐지 종목·신호 이후 보유 기간을 포함한 결과를 확인한다. 과거에 작동했다고 미래 수익이 보장되는 것은 아니다.</li>
+<li><strong>투자 판단과 AI 답변을 분리한다.</strong> AI는 데이터 정리·코드 초안·누락 질문 점검에 사용하고, 종목 선정과 위험 부담은 검증한 자료와 자신의 투자 기준으로 판단한다.</li>
+</ol>
+<h2 id="핵심-요약">핵심 요약</h2>
+<ul>
+<li>쇼츠의 “거래량 3배 + 주가 상승 3% 미만”은 <strong>후보 검색 규칙</strong>으로 표현할 수 있지만, 기관 매집을 증명하지 않는다.</li>
+<li>거래량은 매수와 매도가 함께 만든 체결량이다. 거래량만으로 방향·주체·미래 수익을 확정할 수 없다.</li>
+<li>기관 보유를 확인할 때 13F와 EDGAR가 도움이 되지만, 분기별 사후 자료이므로 실시간 매매 신호가 아니다. <a href="https://www.investor.gov/introduction-investing/investing-basics/glossary/form-13f-reports-filed-institutional-investment">Investor.gov Form 13F</a></li>
+<li>AI에는 최신 데이터, 기준 기간, 계산식, 누락값, 반대 가설을 함께 요구해야 한다. 그래도 AI의 출력은 투자 자문이나 수익 보장이 아니다. <a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/artificial-intelligence-fraud">SEC AI 경고</a></li>
+</ul>
+<h2 id="결론">결론</h2>
+<p>AI를 잘 쓰는 투자 질문은 “오를 종목을 찍어 줘”가 아니라 <strong>검증 가능한 데이터에서 어떤 후보가 나왔고, 그 후보를 왜 믿기 어려운지까지 설명해 달라</strong>에 가깝다. 거래량 급증은 흥미로운 출발점이지만 매집의 증거가 아니다. 뉴스·공시·재무·기관 자료·백테스트를 거친 뒤에도 남는 위험을 감당할 수 있을 때만 다음 판단으로 넘어가야 한다.</p></article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script type="application/javascript" src='https://life-log.gyuha.com/js/toc.js'></script>
+<link rel="stylesheet" href='https://life-log.gyuha.com/css/toc.css' />
+
+  
+</div>
+
+  <div class="footer container-xl width-full p-responsive">
+  <div
+    class="position-relative d-flex flex-row-reverse flex-lg-row flex-wrap flex-lg-nowrap flex-justify-center flex-lg-justify-between flex-sm-items-center pt-6 pb-2 mt-6 f6 text-gray border-top border-gray-light ">
+    <a aria-label="Homepage" title="GitHub" class="footer-octicon d-none d-lg-block mr-lg-4" href="https://life-log.gyuha.com/">
+      <svg height="24" class="octicon octicon-mark-github" viewBox="0 0 16 16" version="1.1" width="24">
+        <path fill-rule="evenodd"
+          d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z">
+        </path>
+      </svg>
+    </a>
+    <ul class="list-style-none d-flex flex-wrap col-12 flex-justify-center flex-lg-justify-between mb-2 mb-lg-0">
+      
+      <li class="mr-3 mr-lg-0">Theme by <a href='https://github.com/MeiK2333/github-style'>github-style</a></li>
+      
+      <li class="mr-3 mr-lg-0">GitHub and the Invertocat logo are trademarks of <a href="https://github.com/">GitHub, Inc.</a></li>
+    </ul>
+  </div>
+  <div class="d-flex flex-justify-center pb-6">
+    <span class="f6 text-gray-light"></span>
+  </div>
+
+
+</div>
+
+</body>
+
+<script type="application/javascript" src="https://life-log.gyuha.com/js/github-style.js"></script>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+<script type="application/javascript" src='https://life-log.gyuha.com/js/search.js'></script>
+
+
+
+<script type="module" src='https://life-log.gyuha.com/js/mermaid.js'></script>
+
+
+
+</html>

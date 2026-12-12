@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ko-kr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <script type="application/javascript" src='https://life-log.gyuha.com/js/theme-mode.js'></script>
+    <link rel="stylesheet" href='https://life-log.gyuha.com/css/frameworks.min.css' />
+    <link rel="stylesheet" href='https://life-log.gyuha.com/css/github.min.css' />
+    <link rel="stylesheet" href='https://life-log.gyuha.com/css/github-style.css' />
+    <link rel="stylesheet" href='https://life-log.gyuha.com/css/light.css' />
+    <link rel="stylesheet" href='https://life-log.gyuha.com/css/dark.css' />
+    <link rel="stylesheet" href='https://life-log.gyuha.com/css/syntax.css' />
+    <title>51줄 Python이 2600만 달러를 벌었다? UChicago 트레이딩 콘테스트 해부 - Life Log</title>
+    
+    <link rel="icon" type='image/x-icon' href='/images/favicon.svg'>
+    
+    <meta name="theme-color" content="#1e2327">
+
+    
+    
+
+    
+    <meta name="description"
+  content="“학생팀이 라이브 트레이딩 콘테스트에서 2600만 달러를 벌었다. Python은 51줄이고, 가격 방향을 맞히는 대신 현재가보다 조금 낮은 매수 주문과 조금 높은 매도 주문을 계속 냈다”는 X 게시물이 화제가 됐다. 원문 게시물의 영상에는 uchicago_case3 GitHub 화면과 UChicago 2022, 3rd place, live round P&amp;L $26M&#43;, Black-Litterman이라는 문구가 보인다.
+다만 공개 저장소가 말하는 것은 2022년 대회 라이브 라운드의 종료 P&amp;L이지, 학생들이 실제 증권시장에서 2600만 달러의 현금을 인출했다는 감사된 실적이 아니다. 또한 영상의 “양쪽에 주문을 둔다”는 요약과 저장소의 실제 코드인 예측 데이터 기반 포트폴리오 리밸런싱은 같은 전략이라고 단정하기 어렵다.
+" />
+<meta name="keywords"
+  content='' />
+<meta name="robots" content="noodp" />
+<link rel="canonical" href="https://life-log.gyuha.com/post/2026/2026-12-05-uchicago-trading-contest-black-litterman/" />
+
+
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="51줄 Python이 2600만 달러를 벌었다? UChicago 트레이딩 콘테스트 해부 - Life Log" />
+<meta name="twitter:description"
+  content="“학생팀이 라이브 트레이딩 콘테스트에서 2600만 달러를 벌었다. Python은 51줄이고, 가격 방향을 맞히는 대신 현재가보다 조금 낮은 매수 주문과 조금 높은 매도 주문을 계속 냈다”는 X 게시물이 화제가 됐다. 원문 게시물의 영상에는 uchicago_case3 GitHub 화면과 UChicago 2022, 3rd place, live round P&amp;L $26M&#43;, Black-Litterman이라는 문구가 보인다.
+다만 공개 저장소가 말하는 것은 2022년 대회 라이브 라운드의 종료 P&amp;L이지, 학생들이 실제 증권시장에서 2600만 달러의 현금을 인출했다는 감사된 실적이 아니다. 또한 영상의 “양쪽에 주문을 둔다”는 요약과 저장소의 실제 코드인 예측 데이터 기반 포트폴리오 리밸런싱은 같은 전략이라고 단정하기 어렵다.
+" />
+<meta name="twitter:site" content="https://life-log.gyuha.com/" />
+<meta name="twitter:creator" content="" />
+<meta name="twitter:image"
+  content="https://life-log.gyuha.com/">
+
+
+<meta property="og:type" content="article" />
+<meta property="og:title" content="51줄 Python이 2600만 달러를 벌었다? UChicago 트레이딩 콘테스트 해부 - Life Log">
+<meta property="og:description"
+  content="“학생팀이 라이브 트레이딩 콘테스트에서 2600만 달러를 벌었다. Python은 51줄이고, 가격 방향을 맞히는 대신 현재가보다 조금 낮은 매수 주문과 조금 높은 매도 주문을 계속 냈다”는 X 게시물이 화제가 됐다. 원문 게시물의 영상에는 uchicago_case3 GitHub 화면과 UChicago 2022, 3rd place, live round P&amp;L $26M&#43;, Black-Litterman이라는 문구가 보인다.
+다만 공개 저장소가 말하는 것은 2022년 대회 라이브 라운드의 종료 P&amp;L이지, 학생들이 실제 증권시장에서 2600만 달러의 현금을 인출했다는 감사된 실적이 아니다. 또한 영상의 “양쪽에 주문을 둔다”는 요약과 저장소의 실제 코드인 예측 데이터 기반 포트폴리오 리밸런싱은 같은 전략이라고 단정하기 어렵다.
+" />
+<meta property="og:url" content="https://life-log.gyuha.com/post/2026/2026-12-05-uchicago-trading-contest-black-litterman/" />
+<meta property="og:site_name" content="51줄 Python이 2600만 달러를 벌었다? UChicago 트레이딩 콘테스트 해부" />
+<meta property="og:image"
+  content="https://life-log.gyuha.com/">
+<meta property="og:image:width" content="2048">
+<meta property="og:image:height" content="1024">
+
+<meta property="article:published_time" content="2026-12-05 00:00:00 &#43;0900 KST" />
+
+
+
+
+
+
+
+
+
+
+
+</head>
+
+
+<body>
+  <div style="position: relative">
+  <header class="Header js-details-container Details px-3 px-md-4 px-lg-5 flex-wrap flex-md-nowrap open Details--on">
+    <div class="Header-item mobile-none" style="margin-top: -4px; margin-bottom: -4px;">
+      <a class="Header-link" href="https://life-log.gyuha.com/">
+        <svg class="octicon" viewBox="0 0 16 16" version="1.1" width="32" height="32" fill="currentColor">
+          <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z">
+          </path>
+        </svg>
+      </a>
+    </div>
+    <div class="Header-item d-md-none">
+      <button class="Header-link btn-link js-details-target" type="button"
+        onclick="document.querySelector('#header-search').style.display = document.querySelector('#header-search').style.display == 'none'? 'block': 'none'">
+        <svg height="24" class="octicon octicon-three-bars" viewBox="0 0 16 16" version="1.1" width="24">
+          <path fill-rule="evenodd" d="M1 2.75A.75.75 0 011.75 2h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 2.75zm0 5A.75.75 0 011.75 7h12.5a.75.75 0 110 1.5H1.75A.75.75 0 011 7.75zM1.75 12a.75.75 0 100 1.5h12.5a.75.75 0 100-1.5H1.75z">
+          </path>
+        </svg>
+      </button>
+    </div>
+    <div style="display: none;" id="header-search"
+      class="Header-item Header-item--full flex-column flex-md-row width-full flex-order-2 flex-md-order-none mr-0 mr-md-3 mt-3 mt-md-0 Details-content--hidden-not-important d-md-flex">
+      <div
+        class="Header-search header-search flex-auto js-site-search position-relative flex-self-stretch flex-md-self-auto mb-3 mb-md-0 mr-0 mr-md-3 scoped-search site-scoped-search js-jump-to">
+        <div class="position-relative">
+          
+          <form target="_blank" id="search-form" action="" accept-charset="UTF-8" method="get"
+            autocomplete="off">
+            <label
+              class="Header-search-label form-control input-sm header-search-wrapper p-0 js-chromeless-input-container header-search-wrapper-jump-to position-relative d-flex flex-justify-between flex-items-center">
+              <input type="text"
+                class="Header-search-input form-control input-sm header-search-input jump-to-field js-jump-to-field js-site-search-focus js-site-search-field is-clearable"
+                name="q" value="" placeholder="Search" autocomplete="off">
+            </label>
+          </form>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="Header-item Header-item--full flex-justify-center d-md-none position-relative">
+      <a class="Header-link " href="https://life-log.gyuha.com/">
+        <svg class="octicon octicon-mark-github v-align-middle" viewBox="0 0 16 16" version="1.1" width="32" height="32" fill="currentColor">
+          <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z">
+          </path>
+        </svg>
+      </a>
+    </div>
+    <div class="Header-item" style="margin-right: 0;">
+      <a href="javascript:void(0)" class="Header-link no-select" onclick="switchTheme()">
+        <svg style="fill: var(--color-profile-color-modes-toggle-moon);" class="no-select" viewBox="0 0 16 16"
+          version="1.1" width="16" height="16">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M4.52208 7.71754C7.5782 7.71754 10.0557 5.24006 10.0557 2.18394C10.0557 1.93498 10.0392 1.68986 10.0074 1.44961C9.95801 1.07727 10.3495 0.771159 10.6474 0.99992C12.1153 2.12716 13.0615 3.89999 13.0615 5.89383C13.0615 9.29958 10.3006 12.0605 6.89485 12.0605C3.95334 12.0605 1.49286 10.001 0.876728 7.24527C0.794841 6.87902 1.23668 6.65289 1.55321 6.85451C2.41106 7.40095 3.4296 7.71754 4.52208 7.71754Z">
+          </path>
+        </svg>
+      </a>
+    </div>
+  </header>
+</div>
+
+  <div id="search-result" class="container-lg px-3 new-discussion-timeline" style="display: none;">
+</div>
+
+  
+<div class="application-main">
+  <div>
+  <main>
+    <div class="gisthead pagehead bg-gray-light pb-0 pt-3 mb-4">
+      <div class="px-0">
+        <div class="mb-3 d-flex px-3 px-md-3 px-lg-5">
+          <div class="flex-auto min-width-0 width-fit mr-3">
+            <div class="d-flex">
+              <div class="d-none d-md-block">
+                <a class="avatar mr-2 flex-shrink-0" href="https://life-log.gyuha.com/">
+                  <img class=" avatar-user"
+                    src="https://life-log.gyuha.com/images/avatar.png"
+                    width="32" height="32"></a>
+              </div>
+              <div class="d-flex flex-column">
+                <h1 class="break-word f3 text-normal mb-md-0 mb-1">
+                  <span class="author">
+                    <a href="https://life-log.gyuha.com/">Gyuha</a>
+                  </span>
+                  <span class="path-divider">/</span>
+                  <strong class="mr-1 break-word">
+                    <a href="https://life-log.gyuha.com/post/2026/2026-12-05-uchicago-trading-contest-black-litterman/">51줄 Python이 2600만 달러를 벌었다? UChicago 트레이딩 콘테스트 해부</a>
+                  </strong>
+                </h1>
+                <div class="note m-0">
+                  Created <relative-time datetime="Sat, 05 Dec 2026 00:00:00 &#43;0900"
+                    class="no-wrap">
+                    Sat, 05 Dec 2026 00:00:00 &#43;0900</relative-time>
+
+                  
+                  <span class="file-info-divider"></span>
+                  Modified <relative-time datetime="Sat, 05 Dec 2026 21:57:10 &#43;0900"
+                    class="no-wrap">
+                    Sat, 05 Dec 2026 21:57:10 &#43;0900</relative-time>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-lg px-3 new-discussion-timeline">
+      <div class="repository-content gist-content">
+        <div>
+          <div class="js-gist-file-update-container js-task-list-container file-box">
+            <div id="file-pytest" class="file my-2">
+              <div id="post-header" class="file-header d-flex flex-md-items-center flex-items-start sticky-header" style="z-index: 2">
+                <div class="file-info d-flex flex-md-items-center flex-items-start flex-order-1 flex-auto">
+                  <div class="text-mono f6 flex-auto pr-3 flex-order-2 flex-md-order-1 mt-2 mt-md-0">
+                    
+                    <summary id="toc-toggle" onclick="clickToc()" class="btn btn-octicon m-0 mr-2 p-2">
+                      <svg aria-hidden="true" viewBox="0 0 16 16" height="16" width="16" class="octicon octicon-list-unordered">
+                        <path fill-rule="evenodd" d="M2 4a1 1 0 100-2 1 1 0 000 2zm3.75-1.5a.75.75 0 000 1.5h8.5a.75.75 0 000-1.5h-8.5zm0 5a.75.75 0 000 1.5h8.5a.75.75 0 000-1.5h-8.5zm0 5a.75.75 0 000 1.5h8.5a.75.75 0 000-1.5h-8.5zM3 8a1 1 0 11-2 0 1 1 0 012 0zm-1 6a1 1 0 100-2 1 1 0 000 2z"></path>
+                      </svg>
+                    </summary>
+                    <details-menu class="SelectMenu" id="toc-details" style="display: none;">
+                      <div class="SelectMenu-modal rounded-3 mt-1" style="max-height: 340px;">
+                        <div class="SelectMenu-list SelectMenu-list--borderless p-2" style="overscroll-behavior: contain;" id="toc-list">
+                        </div>
+                      </div>
+                    </details-menu>
+                      <span class="d-none d-md-inline">3019 Words</span>
+                    
+
+                  </div>
+                  <div class="file-actions flex-order-2 pt-0">
+                    
+                    
+                    <a class="muted-link mr-3" href="https://life-log.gyuha.com/tags/%ED%88%AC%EC%9E%90">
+                      <svg class="octicon octicon-tag" viewBox="0 0 16 16" version="1.1" width="16" height="16">
+                        <path fill-rule="evenodd"
+                          d="M2.5 7.775V2.75a.25.25 0 01.25-.25h5.025a.25.25 0 01.177.073l6.25 6.25a.25.25 0 010 .354l-5.025 5.025a.25.25 0 01-.354 0l-6.25-6.25a.25.25 0 01-.073-.177zm-1.5 0V2.75C1 1.784 1.784 1 2.75 1h5.025c.464 0 .91.184 1.238.513l6.25 6.25a1.75 1.75 0 010 2.474l-5.026 5.026a1.75 1.75 0 01-2.474 0l-6.25-6.25A1.75 1.75 0 011 7.775zM6 5a1 1 0 100 2 1 1 0 000-2z">
+                        </path>
+                      </svg>
+                      투자
+                    </a>
+                    
+                    <a class="muted-link mr-3" href="https://life-log.gyuha.com/tags/%EC%83%9D%EC%84%B1%ED%98%95ai">
+                      <svg class="octicon octicon-tag" viewBox="0 0 16 16" version="1.1" width="16" height="16">
+                        <path fill-rule="evenodd"
+                          d="M2.5 7.775V2.75a.25.25 0 01.25-.25h5.025a.25.25 0 01.177.073l6.25 6.25a.25.25 0 010 .354l-5.025 5.025a.25.25 0 01-.354 0l-6.25-6.25a.25.25 0 01-.073-.177zm-1.5 0V2.75C1 1.784 1.784 1 2.75 1h5.025c.464 0 .91.184 1.238.513l6.25 6.25a1.75 1.75 0 010 2.474l-5.026 5.026a1.75 1.75 0 01-2.474 0l-6.25-6.25A1.75 1.75 0 011 7.775zM6 5a1 1 0 100 2 1 1 0 000-2z">
+                        </path>
+                      </svg>
+                      생성형ai
+                    </a>
+                    
+                    
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="Box-body px-5 pb-5" style="z-index: 1">
+                <article class="markdown-body entry-content container-lg"><p>“학생팀이 라이브 트레이딩 콘테스트에서 2600만 달러를 벌었다. Python은 51줄이고, 가격 방향을 맞히는 대신 현재가보다 조금 낮은 매수 주문과 조금 높은 매도 주문을 계속 냈다”는 X 게시물이 화제가 됐다. <a href="https://x.com/foodloss_otoko/status/2124557763594637648?a=VEbItZUyOwwr34T0YTo&amp;s=35">원문 게시물</a>의 영상에는 <code>uchicago_case3</code> GitHub 화면과 <code>UChicago 2022</code>, <code>3rd place</code>, <code>live round P&amp;L $26M+</code>, <code>Black-Litterman</code>이라는 문구가 보인다.</p>
+<p>다만 공개 저장소가 말하는 것은 <strong>2022년 대회 라이브 라운드의 종료 P&amp;L</strong>이지, 학생들이 실제 증권시장에서 2600만 달러의 현금을 인출했다는 감사된 실적이 아니다. 또한 영상의 “양쪽에 주문을 둔다”는 요약과 저장소의 실제 코드인 <strong>예측 데이터 기반 포트폴리오 리밸런싱</strong>은 같은 전략이라고 단정하기 어렵다.</p>
+<h2 id="sources">Sources</h2>
+<ul>
+<li><a href="https://x.com/foodloss_otoko/status/2124557763594637648?a=VEbItZUyOwwr34T0YTo&amp;s=35">X 원문: 학생팀의 2600만 달러·51줄 Python 주장</a> — 일본어 게시물과 첨부 영상의 화면을 확인했다.</li>
+<li><a href="https://github.com/aardisaputra/uchicago_case3">GitHub: aardisaputra/uchicago_case3</a> — README의 대회·수익·모델 설명과 <code>case3.ipynb</code> 구조를 확인했다.</li>
+<li><a href="https://tradingcompetition.uchicago.edu/competition.html">UChicago Trading Competition 공식 페이지</a> — 2022년 대회와 순위의 공식 맥락을 확인했다.</li>
+<li><a href="https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/artificial-intelligence-fraud">Investor.gov: AI와 투자 사기 경고</a> — AI·온라인 정보만으로 투자 결정을 내리지 말라는 주의사항을 참고했다.</li>
+<li><a href="https://www.esma.europa.eu/sites/default/files/2025-03/ESMA_Warning_on_the_use_of_AI_-_EN.pdf">ESMA: Using AI for Investing</a> — AI 출력의 부정확성·불완전성·최신성 한계를 참고했다.</li>
+</ul>
+<h2 id="먼저-확인할-수-있는-사실과-확인할-수-없는-사실">먼저 확인할 수 있는 사실과 확인할 수 없는 사실</h2>
+<p>GitHub README는 이 프로젝트를 “UChicago Trading Competition 2022 Case 3의 Stock Portfolio Rebalancing Bot”이라고 설명한다. README가 직접 적은 수치는 <strong>3위</strong>와 <strong>라이브 라운드 종료 수익 $26,850,723</strong>이며, 전략은 <strong>Black–Litterman 모델 기반</strong>이다. 이는 원문 영상의 큰 숫자와 일치하지만, 저장소 자체가 대회 운영 서버의 원장이나 거래 명세를 제공하는 것은 아니다.</p>
+<p>UChicago 공식 페이지는 해당 행사가 알고리즘 트레이딩 대회라는 맥락과 2022년 순위를 확인해 준다. 그러나 공식 페이지에서 README의 정확한 <code>$26,850,723</code> 계산 과정까지 확인되지는 않는다. 따라서 이 글에서는 숫자를 “공개 저장소가 보고한 대회 P&amp;L”로 표현한다.</p>
+<pre class="mermaid">flowchart TD
+    A[&#34;X 게시물의 주장&#34;] --&gt; B[&#34;GitHub README 대조&#34;]
+    B --&gt; C[&#34;3위·라이브 라운드 P&amp;L $26,850,723&#34;]
+    C --&gt; D{&#34;실제 현금 수익인가?&#34;}
+    D --&gt;|&#34;공개 자료만으로 확정 불가&#34;| E[&#34;대회 점수·시뮬레이션 조건으로 한정&#34;]
+    D --&gt;|&#34;추가 원장·규정 확인&#34;| F[&#34;독립 검증 필요&#34;]
+    classDef claimTone fill:#ffc8c4,color:#333,stroke:#c9817d
+    classDef evidenceTone fill:#c5dcef,color:#333,stroke:#7fa5c4
+    classDef cautionTone fill:#fde8c0,color:#333,stroke:#c9a768
+    class A claimTone
+    class B,C evidenceTone
+    class D,E,F cautionTone</pre>
+<h2 id="현재가-아래-매수위-매도는-시장조성의-직관이다">“현재가 아래 매수·위 매도”는 시장조성의 직관이다</h2>
+<p>게시물의 설명만 보면 전략은 현재 가격 주변에 매수호가(bid)와 매도호가(ask)를 동시에 두고 체결될 때 스프레드를 얻는 <strong>양면 호가</strong>에 가깝다.</p>
+<pre class="mermaid">flowchart TD
+    A[&#34;참고 가격&#34;] --&gt; B[&#34;조금 낮은 매수호가&#34;]
+    A --&gt; C[&#34;조금 높은 매도호가&#34;]
+    B --&gt; D[&#34;매수 체결&#34;]
+    C --&gt; E[&#34;매도 체결&#34;]
+    D --&gt; F[&#34;재고·가격위험 관리&#34;]
+    E --&gt; F
+    F --&gt; G[&#34;스프레드·수수료·슬리피지 반영&#34;]
+    classDef priceTone fill:#c5dcef,color:#333,stroke:#7fa5c4
+    classDef quoteTone fill:#c0ecd3,color:#333,stroke:#80b995
+    classDef riskTone fill:#ffc8c4,color:#333,stroke:#c9817d
+    classDef resultTone fill:#fde8c0,color:#333,stroke:#c9a768
+    class A priceTone
+    class B,C quoteTone
+    class D,E,F riskTone
+    class G resultTone</pre>
+<p>이 구조는 “가격 방향을 맞히지 않아도 된다”는 장점처럼 들리지만, 주문이 한쪽만 체결되면 재고가 쌓인다. 급격한 가격 이동, 체결 지연, 수수료, 호가 우선순위, 정보가 빠른 상대의 **역선택(adverse selection)**도 결과를 바꾼다. 그러므로 매수·매도 주문을 놓는다는 설명만으로 안정적인 수익 전략이라고 결론 내릴 수 없다.</p>
+<h2 id="공개-노트북은-오히려-포트폴리오-리밸런싱에-가깝다">공개 노트북은 오히려 포트폴리오 리밸런싱에 가깝다</h2>
+<p><code>case3.ipynb</code>를 읽으면 단순한 51줄짜리 호가 봇만 보이는 것이 아니다. 코드에는 9개 자산의 가격과 세 명의 분석가 예측 데이터를 읽고, 로그수익률·분산-공분산 행렬·시가총액 가중치·시장 내재수익률을 계산하는 단계가 있다. 이후 Black–Litterman 식으로 기대수익률을 만들고 최종 포트폴리오 가중치를 반환한다.</p>
+<pre class="mermaid">flowchart TD
+    A[&#34;9개 자산 가격&#34;] --&gt; B[&#34;로그수익률·공분산&#34;]
+    C[&#34;분석가 3명 예측&#34;] --&gt; D[&#34;시장 전망(view)&#34;]
+    E[&#34;시가총액·위험회피도&#34;] --&gt; F[&#34;시장 내재수익률&#34;]
+    B --&gt; G[&#34;Black–Litterman 결합&#34;]
+    D --&gt; G
+    F --&gt; G
+    G --&gt; H[&#34;기대수익률&#34;]
+    H --&gt; I[&#34;목표 포트폴리오 가중치&#34;]
+    I --&gt; J[&#34;다음 시점 리밸런싱&#34;]
+    classDef inputTone fill:#c5dcef,color:#333,stroke:#7fa5c4
+    classDef modelTone fill:#e0c8ef,color:#333,stroke:#a183bd
+    classDef outputTone fill:#c0ecd3,color:#333,stroke:#80b995
+    class A,C,E inputTone
+    class B,D,F,G,H modelTone
+    class I,J outputTone</pre>
+<p>Black–Litterman은 시장 포트폴리오가 암묵적으로 반영하는 기대수익률에 투자자의 전망과 그 신뢰도를 결합하는 틀이다. 이 저장소에서는 <code>tau</code>, 위험회피 파라미터, picking matrix, 공분산 행렬을 사용해 여러 예측을 섞는다. 즉 “51줄”이라는 표현은 전체 아이디어와 데이터 준비·실행 환경을 대표하지 않는다. 저장소의 핵심 함수와 입력 CSV가 이미 존재하고, 실제 대회 러너와 체결 규칙은 별도 환경에 있었을 가능성이 있기 때문이다.</p>
+<h2 id="숫자를-재현하려면-무엇을-확인해야-하나">숫자를 재현하려면 무엇을 확인해야 하나</h2>
+<p>README의 P&amp;L만 복사하는 대신 다음 순서로 검증해야 한다.</p>
+<pre class="mermaid">flowchart TD
+    A[&#34;README의 P&amp;L 주장&#34;] --&gt; B[&#34;대회 규정·초기자본 확인&#34;]
+    B --&gt; C[&#34;노트북·CSV·파라미터 고정&#34;]
+    C --&gt; D[&#34;동일 기간 재실행&#34;]
+    D --&gt; E[&#34;수익·최대낙폭·회전율 계산&#34;]
+    E --&gt; F[&#34;수수료·슬리피지·한도 반영&#34;]
+    F --&gt; G[&#34;독립 기간·시나리오 검증&#34;]
+    classDef sourceTone fill:#c5dcef,color:#333,stroke:#7fa5c4
+    classDef testTone fill:#fde8c0,color:#333,stroke:#c9a768
+    classDef reportTone fill:#c0ecd3,color:#333,stroke:#80b995
+    class A,B,C sourceTone
+    class D,E,F testTone
+    class G reportTone</pre>
+<p>특히 대회 P&amp;L에는 실제 시장과 다른 가격·주문 체결 규칙, 포지션 한도, 평가 시점이 적용될 수 있다. 초기 자본, 레버리지, 거래비용, 미실현 손익 처리, 데이터가 미래 정보를 포함했는지(look-ahead bias)를 모르면 숫자만으로 전략의 우수성을 비교할 수 없다.</p>
+<h2 id="투자자-관점에서의-안전한-해석">투자자 관점에서의 안전한 해석</h2>
+<p>AI가 붙은 쇼츠나 X 스레드는 복잡한 시스템을 “51줄”과 “2600만 달러”라는 두 숫자로 압축한다. Investor.gov와 ESMA도 온라인 AI 정보가 부정확하거나 불완전할 수 있으므로 그것만으로 투자 결정을 내리지 말라고 경고한다. 이 사례에서 안전한 결론은 다음 세 가지다.</p>
+<ul>
+<li><strong>확인된 것:</strong> 공개 GitHub 프로젝트는 2022 UChicago 대회 Case 3, 3위, 종료 P&amp;L $26,850,723, Black–Litterman 기반이라고 명시한다.</li>
+<li><strong>추정에 그치는 것:</strong> X 영상의 양면 호가 설명이 저장소의 전체 구현과 동일한지, 또는 영상 편집자가 시장조성 직관으로 단순화했는지는 확인되지 않는다.</li>
+<li><strong>확인되지 않은 것:</strong> 이 수익이 실제 현금 수익인지, 동일한 코드를 오늘의 거래소에서 재현할 수 있는지, 미래 데이터·대회 전용 규칙의 영향을 제거했는지는 공개 자료만으로 알 수 없다.</li>
+</ul>
+<h2 id="핵심-요약">핵심 요약</h2>
+<ol>
+<li><code>$26,850,723</code>은 GitHub README가 보고한 <strong>2022 대회 라이브 라운드 P&amp;L</strong>이며, 감사된 실거래 수익으로 단정하면 안 된다.</li>
+<li>“아래에 사고 위에 판다”는 설명은 시장조성의 직관이지만, 저장소의 노트북은 예측 데이터와 Black–Litterman을 이용한 포트폴리오 리밸런싱 구조를 보여준다.</li>
+<li>실제 전략을 평가하려면 대회 규정, 입력 데이터, 비용, 체결·재고 제약, 미래정보 누수와 독립 검증 결과를 함께 확인해야 한다.</li>
+</ol>
+<h2 id="결론">결론</h2>
+<p>이 사례의 진짜 교훈은 짧은 코드가 거액을 보장한다는 것이 아니다. <strong>시장 가정과 데이터·평가 규칙이 코드보다 먼저 결과를 만든다</strong>는 점이다. 공개 저장소는 Black–Litterman 리밸런싱을 공부할 좋은 출발점이지만, X의 숫자를 투자 신호로 복사하기보다 동일한 입력과 비용을 고정한 재현 실험으로 다시 검증해야 한다.</p></article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+<script type="application/javascript" src='https://life-log.gyuha.com/js/toc.js'></script>
+<link rel="stylesheet" href='https://life-log.gyuha.com/css/toc.css' />
+
+  
+</div>
+
+  <div class="footer container-xl width-full p-responsive">
+  <div
+    class="position-relative d-flex flex-row-reverse flex-lg-row flex-wrap flex-lg-nowrap flex-justify-center flex-lg-justify-between flex-sm-items-center pt-6 pb-2 mt-6 f6 text-gray border-top border-gray-light ">
+    <a aria-label="Homepage" title="GitHub" class="footer-octicon d-none d-lg-block mr-lg-4" href="https://life-log.gyuha.com/">
+      <svg height="24" class="octicon octicon-mark-github" viewBox="0 0 16 16" version="1.1" width="24">
+        <path fill-rule="evenodd"
+          d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z">
+        </path>
+      </svg>
+    </a>
+    <ul class="list-style-none d-flex flex-wrap col-12 flex-justify-center flex-lg-justify-between mb-2 mb-lg-0">
+      
+      <li class="mr-3 mr-lg-0">Theme by <a href='https://github.com/MeiK2333/github-style'>github-style</a></li>
+      
+      <li class="mr-3 mr-lg-0">GitHub and the Invertocat logo are trademarks of <a href="https://github.com/">GitHub, Inc.</a></li>
+    </ul>
+  </div>
+  <div class="d-flex flex-justify-center pb-6">
+    <span class="f6 text-gray-light"></span>
+  </div>
+
+
+</div>
+
+</body>
+
+<script type="application/javascript" src="https://life-log.gyuha.com/js/github-style.js"></script>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/fuse.js/dist/fuse.min.js"></script>
+<script type="application/javascript" src='https://life-log.gyuha.com/js/search.js'></script>
+
+
+
+<script type="module" src='https://life-log.gyuha.com/js/mermaid.js'></script>
+
+
+
+</html>
